@@ -20,9 +20,8 @@
 ---
 
 ### 🔥 About Me  
-- 🔭 Currently working as a **Backend Developer and Teaching Assistant**  
-- 🌱 Learning **.NET Core**  
-- 👯 Looking to collaborate on **Web Applications using .NET**  
+- 🔭 Currently working as a **Assistant Instructor at HTU | Software Engineer & AI-Assisted Dev Specialist (Vibe Coding) | Senior Tech Educator & Curriculum Developer**  
+- 👯 Looking to collaborate on **Web Applications**  
 - 👨‍💻 All of my projects are available at:  
   **https://hikmatyahya.github.io/**  
 - 💬 Ask me about **Building Web Applications with .NET**  
