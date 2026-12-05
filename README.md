@@ -24,7 +24,7 @@
 - 👯 Looking to collaborate on **Web Applications**  
 - 👨‍💻 All of my projects are available at:  
   **https://hikmatyahya.github.io/**  
-- 💬 Ask me about **Building Web Applications with .NET**  
+- 💬 Ask me about **Building ERP and Web Applications**  
 - 📫 Contact me: **HIKMAT.YAHYA@HOTMAIL.COM**  
 - 📄 View my experience: **https://shorturl.at/brFQZ**  
 - ⚡ Fun fact:  
